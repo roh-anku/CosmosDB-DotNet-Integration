@@ -1,0 +1,6 @@
+@CosmosDB_DotNet.API_HostAddress = http://localhost:5174
+
+GET {{CosmosDB_DotNet.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
